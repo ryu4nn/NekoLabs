@@ -2,7 +2,7 @@
 
 > Code snippets, scripts, and tiny utilities from the NekoLabs lab, all in one place.
 
-This repository is the public source behind **[snippets.nekolabs.pl](https://snippets.nekolabs.pl/)** — a browsable collection of small, self-contained Node.js utilities and unofficial service clients. Every entry lives in its own folder with a dedicated README documenting its requirements and API.
+This repository is the public source behind **[snippets.nekolabs.pl](https://builds.nekolabs.pl/)** — a browsable collection of small, self-contained Node.js utilities and unofficial service clients. Every entry lives in its own folder with a dedicated README documenting its requirements and API.
 
 ## Repository layout
 
@@ -15,7 +15,7 @@ Snippets/
 
 The folder name always matches the module filename without its extension. Each folder's `README.md` is the place to look for details on that specific utility.
 
-The [NekoLabs Snippets](https://snippets.nekolabs.pl/) site reads this repository directly through the GitHub API and caches the listing for 5 minutes. New entries can be added manually or uploaded from [snippets.nekolabs.pl/upload](https://snippets.nekolabs.pl/upload).
+The [NekoLabs Snippets](https://builds.nekolabs.pl/) site reads this repository directly through the GitHub API and caches the listing for 5 minutes. New entries can be added manually or uploaded from [snippets.nekolabs.pl/upload](https://builds.nekolabs.pl/upload).
 
 ## Notes
 
@@ -28,5 +28,5 @@ The [NekoLabs Snippets](https://snippets.nekolabs.pl/) site reads this repositor
 
 NekoLabs. is built by Ryuann ([@ryu4nn](https://github.com/ryu4nn)) and Nyxz ([@andhikagg](https://github.com/andhikagg)).
 
-- Website: [snippets.nekolabs.pl](https://snippets.nekolabs.pl/)
+- Website: [snippets.nekolabs.pl](https://builds.nekolabs.pl/)
 - Repository: [github.com/ryu4nn/NekoLabs](https://github.com/ryu4nn/NekoLabs)
